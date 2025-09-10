@@ -1,0 +1,31 @@
+---
+brand: "Lenovo"
+model_name: "V15 G4"
+processor: "Ryzen 3 Quad Core"
+operating_system: "DOS"
+storage_mb: "512"
+ram_gb: "8"
+screen_size: "39.62"
+touch_screen: "No"
+price: "335.88"
+---
+# Laptop
+
+## Especificaciones
+
+- **Brand**: Lenovo
+- **Model Name**: V15 G4
+- **Processor**: Ryzen 3 Quad Core
+- **Operating System**: DOS
+- **Storage Mb**: 512
+- **Ram Gb**: 8
+- **Screen Size**: 39.62
+- **Touch Screen**: No
+- **Price**: 335.88
+
+---
+
+Descripción breve:
+
+
+Sin descripción.

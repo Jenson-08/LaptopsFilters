@@ -1,0 +1,31 @@
+---
+brand: "DELL"
+model_name: "Vostro 5620"
+processor: "Core i5"
+operating_system: "Windows 11 Home"
+storage_mb: "512"
+ram_gb: "8"
+screen_size: "40.64"
+touch_screen: "No"
+price: "767.88"
+---
+# Laptop
+
+## Especificaciones
+
+- **Brand**: DELL
+- **Model Name**: Vostro 5620
+- **Processor**: Core i5
+- **Operating System**: Windows 11 Home
+- **Storage Mb**: 512
+- **Ram Gb**: 8
+- **Screen Size**: 40.64
+- **Touch Screen**: No
+- **Price**: 767.88
+
+---
+
+Descripción breve:
+
+
+Sin descripción.
