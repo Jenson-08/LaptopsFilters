@@ -1,6 +1,6 @@
 <template>
   <header class="site-header">
-    <h1 class="site-title">The UNA Times</h1>
+    <h1 class="site-title">Extreme Tech</h1>
     <nav class="main-nav">
       <NuxtLink to="/">Home</NuxtLink>
       <a href="https://www.una.ac.cr/" target="_blank" rel="noopener">About</a>

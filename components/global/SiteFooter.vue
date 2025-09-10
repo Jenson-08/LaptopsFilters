@@ -1,6 +1,6 @@
 <template>
   <footer class="site-footer">
-    <p>© 2025 The UNA Times. All rights reserved.</p>
+    <p>© 2025 Extreme Tech. All rights reserved.</p>
   </footer>
 </template>
 
