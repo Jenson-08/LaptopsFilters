@@ -1,1 +1,1 @@
-Netlify link: https://tarea1blogjensonperez.netlify.app/
+Netlify link: https://tarea2arquitecturajensonperez.netlify.app/
